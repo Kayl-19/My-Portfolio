@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">YourName</a>
+    <button id="menuButton" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="journey.html">Journey</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="block page-title">
+      <p class="tag">Get in touch</p>
+      <h1>Let's <em>connect.</em></h1>
+      <p>Have a question or an idea? Send me a message.</p>
+    </section>
+
+    <!-- EDIT: replace the email (2 places) and GitHub username -->
+    <section class="block split">
+      <div>
+        <h2>Contact details</h2>
+        <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+        <p>Location: [City, Province]</p>
+        <div class="actions"><a class="button outline" href="https://github.com/your-username">My GitHub</a></div>
+      </div>
+      <form id="contactForm" data-email="youremail@example.com">
+        <label>Your name <input name="name" required></label>
+        <label>Subject <input name="subject" required></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button class="button" type="submit">Send message</button>
+        <small>This opens your email app with the message filled in.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year">2026</span> Your Name</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
